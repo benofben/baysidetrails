@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2d5016"/>
+  <!-- Stylized evergreen tree -->
+  <polygon points="32,8 17,27 25,27 14,42 50,42 39,27 47,27" fill="#ffffff"/>
+  <rect x="29" y="42" width="6" height="8" rx="1" fill="#ffffff"/>
+  <!-- Waterfront wave / trail accent -->
+  <path d="M12 53 Q22 48 32 53 T52 53" fill="none" stroke="#a8d070" stroke-width="4" stroke-linecap="round"/>
+</svg>

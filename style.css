@@ -120,7 +120,14 @@ a:hover {
 }
 
 .year-section:first-of-type {
+  margin-top: 1rem;
+  padding-top: 0;
   border-top: none;
+}
+
+.year-section:first-of-type > h2:first-child,
+.year-section:first-of-type .page-original > h2:first-child {
+  margin-top: 0.25rem;
 }
 
 .year-section h2[id] {
@@ -437,11 +444,15 @@ body.lightbox-open {
 
 /* Get Involved page */
 .involve-intro {
-  margin-top: 1.5rem;
+  margin-top: 0.9rem;
 }
 
 .involve-intro p {
-  margin: 1rem 0;
+  margin: 0.85rem 0;
+}
+
+.involve-intro p:first-child {
+  margin-top: 0;
 }
 
 .section-lead {

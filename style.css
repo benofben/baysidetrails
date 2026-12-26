@@ -37,14 +37,9 @@ nav .site-title {
   color: #fff;
   font-size: 1.1rem;
   font-weight: 600;
-  text-decoration: none;
   padding: 1rem 0;
   flex-shrink: 0;
   margin-right: 2rem;
-}
-
-nav .site-title:hover {
-  color: #fff;
 }
 
 nav .nav-links {

@@ -43,6 +43,10 @@ nav .site-title {
   margin-right: 2rem;
 }
 
+nav .site-title:hover {
+  color: #fff;
+}
+
 nav .nav-links {
   display: flex;
   gap: 0;

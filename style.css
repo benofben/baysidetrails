@@ -158,6 +158,146 @@ a:hover {
   border-radius: 4px;
 }
 
+.gallery.two-up {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery.two-up img {
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Carousel gallery for multi-photo sections */
+.carousel-widget {
+  margin: 1.5rem 0;
+  background: #f8fdf2;
+  border: 1px solid #d0e8b0;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.carousel-widget:focus {
+  outline: 2px solid #5a8a25;
+  outline-offset: 2px;
+}
+
+.carousel-stage {
+  position: relative;
+  background: #141a10;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 480px;
+  touch-action: pan-y;
+}
+
+.carousel-main-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(30, 58, 10, 0.78);
+  color: #fff;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, transform 0.15s ease;
+  z-index: 2;
+}
+
+.carousel-btn:hover {
+  background: rgba(45, 80, 22, 0.96);
+}
+
+.carousel-btn:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.carousel-btn-prev {
+  left: 0.75rem;
+}
+
+.carousel-btn-next {
+  right: 0.75rem;
+}
+
+.carousel-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.25rem 0.25rem;
+  font-size: 0.85rem;
+  color: #3d6b1f;
+}
+
+.carousel-counter {
+  font-weight: 600;
+}
+
+.carousel-hint {
+  color: #6b7c5e;
+  font-size: 0.8rem;
+}
+
+.carousel-thumbs {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding: 0.35rem 0 0.2rem;
+  scrollbar-width: thin;
+  scrollbar-color: #a8d070 transparent;
+}
+
+.carousel-thumb {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 52px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.6;
+  background: #dde8d2;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.carousel-thumb:hover {
+  opacity: 0.9;
+}
+
+.carousel-thumb.active {
+  border-color: #2d5016;
+  opacity: 1;
+}
+
+.carousel-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* Lead image */
 .lead-image {
   width: 100%;
@@ -209,6 +349,40 @@ a:hover {
 
 .lightbox-close:hover {
   background: rgba(255, 255, 255, 0.35);
+}
+
+.lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.lightbox-nav[hidden] {
+  display: none;
+}
+
+.lightbox-prev {
+  left: 1rem;
+}
+
+.lightbox-next {
+  right: 1rem;
 }
 
 .lightbox-caption {
@@ -294,4 +468,9 @@ footer .footer-links a:hover {
   nav .site-title { font-size: 0.95rem; margin-right: 1rem; }
   nav .nav-links a { padding: 0.75rem 0.6rem; font-size: 0.82rem; }
   .gallery { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .gallery.two-up { grid-template-columns: 1fr; }
+  .carousel-stage { height: 300px; }
+  .carousel-btn { width: 38px; height: 38px; font-size: 1.5rem; }
+  .carousel-thumb { width: 58px; height: 44px; }
+  .carousel-hint { display: none; }
 }

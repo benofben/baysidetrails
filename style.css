@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -75,6 +80,7 @@ nav .nav-links a.active {
 main {
   flex: 1;
   width: 100%;
+  min-width: 0;
   max-width: 860px;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4rem;
@@ -110,6 +116,7 @@ p {
 a {
   color: #4a7a1e;
   text-decoration: underline;
+  overflow-wrap: anywhere;
 }
 
 a:hover {
@@ -203,6 +210,9 @@ a:hover {
 /* Carousel gallery for multi-photo sections */
 .carousel-widget {
   margin: 1.5rem 0;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
   background: #f8fdf2;
   border: 1px solid #d0e8b0;
   border-radius: 8px;
@@ -295,6 +305,7 @@ a:hover {
 .carousel-thumbs {
   display: flex;
   gap: 0.45rem;
+  max-width: 100%;
   overflow-x: auto;
   padding: 0.35rem 0 0.2rem;
   scrollbar-width: thin;

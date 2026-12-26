@@ -464,7 +464,7 @@ footer .footer-links {
   gap: 1.5rem;
   list-style: none;
   padding: 0;
-  margin: 0 0 0.75rem;
+  margin: 0;
   flex-wrap: wrap;
 }
 

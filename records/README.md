@@ -28,3 +28,7 @@ Self-contained archive of federal, state, and City of Tacoma public records docu
 - [`2024-07-tacoma-es-faq.pdf`](2024-07-tacoma-es-faq.pdf) — July 2024 City of Tacoma Environmental Services FAQ on Bayside Trail & Garfield Gulch
 - [`2025-12-02-rco-inspection-report-4477.pdf`](2025-12-02-rco-inspection-report-4477.pdf) — WA RCO Inspection Report #4477 (Dec 2, 2025; accepted Jan 22, 2026)
 - [`2026-09-15-parks-tacoma-apology-letter.pdf`](2026-09-15-parks-tacoma-apology-letter.pdf) — September 15, 2026 Parks Tacoma formal apology letter to Ben Lackey
+
+## Complete Public Records Production Folders
+- [`T021572/`](T021572/) — Full City of Tacoma public records production for 2009 Garfield Gulch wetland permit (`WET2009-40000130123`, 14 files: JARPA, Site Plan, SWPPP, Hydrology Narrative, Decision, Wetland Delineation)
+- [`RCO.2025.15-250705/`](RCO.2025.15-250705/) — Full WA RCO e-discovery production (`2025-06-30`, 440 files across `Items/` and `Sharepoint items/`: statewide LWCF compliance spreadsheets, PRISM extracts, inspection logs, and `.msg` emails; excludes only one 429.8 MB archival PDF, `Records Center Transmittals (old).pdf`, which exceeds GitHub's 100 MB file limit)

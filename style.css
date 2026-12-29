@@ -568,6 +568,192 @@ ul li {
   margin: 0.4rem 0;
 }
 
+/* WOW Feed */
+.feed-intro {
+  margin-top: 1.25rem;
+  color: #3a3a3a;
+}
+
+.feed-controls {
+  background: #f5f9f0;
+  border: 1px solid #d6e5c3;
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  margin: 1.5rem 0 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.feed-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.feed-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.feed-filter-btn {
+  appearance: none;
+  background: #fff;
+  color: #2d5016;
+  border: 1px solid #bfd6a4;
+  border-radius: 999px;
+  padding: 0.32rem 0.78rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.feed-filter-btn:hover {
+  background: #eaf3de;
+  border-color: #5a8a25;
+}
+
+.feed-filter-btn.active {
+  background: #2d5016;
+  color: #fff;
+  border-color: #2d5016;
+}
+
+.feed-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feed-search-input {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #bfd6a4;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-family: inherit;
+  color: #2c2c2c;
+  background: #fff;
+}
+
+.feed-search-input:focus {
+  outline: 2px solid #5a8a25;
+  outline-offset: 1px;
+}
+
+.feed-count {
+  font-size: 0.84rem;
+  color: #556b3f;
+  white-space: nowrap;
+}
+
+.feed-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.feed-card {
+  border: 1px solid #e2ead8;
+  border-left: 4px solid #5a8a25;
+  border-radius: 8px;
+  padding: 1.15rem 1.25rem;
+  background: #fff;
+  scroll-margin-top: 4.5rem;
+}
+
+.feed-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.84rem;
+}
+
+.feed-date {
+  color: #5a7a38;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.feed-date:hover {
+  text-decoration: underline;
+}
+
+.feed-photo-badge {
+  background: #eef5e4;
+  color: #365c1b;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.feed-card-title {
+  margin: 0 0 0.45rem;
+  font-size: 1.18rem;
+  line-height: 1.35;
+  color: #1e3a0a;
+}
+
+.feed-card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.feed-card-title a:hover {
+  color: #4a7a1e;
+  text-decoration: underline;
+}
+
+.feed-card-summary {
+  margin: 0 0 0.85rem;
+  color: #3d3d3d;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.feed-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+}
+
+.feed-link-primary {
+  color: #2d5016;
+  font-weight: 600;
+  text-decoration: none;
+  margin-right: 0.35rem;
+}
+
+.feed-link-primary:hover {
+  text-decoration: underline;
+}
+
+.feed-link-source {
+  color: #48642d;
+  background: #f4f8ef;
+  border: 1px solid #d6e5c3;
+  border-radius: 999px;
+  padding: 0.14rem 0.62rem;
+  text-decoration: none;
+  font-size: 0.78rem;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.feed-link-source:hover {
+  background: #e6f0d8;
+  border-color: #5a8a25;
+}
+
 /* Footer */
 footer {
   background: #1e3a0a;

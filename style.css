@@ -981,8 +981,13 @@ footer .footer-links a:hover {
 @media (max-width: 600px) {
   h1 { font-size: 1.7rem; }
   h2 { font-size: 1.25rem; }
-  nav .site-title { font-size: 0.95rem; margin-right: 1rem; }
-  nav .nav-links a { padding: 0.75rem 0.6rem; font-size: 0.82rem; }
+  nav .nav-inner { padding: 0 0.5rem; flex-wrap: wrap; }
+  nav .site-title { font-size: 0.85rem; margin-right: 0.45rem; padding: 0.7rem 0; white-space: nowrap; }
+  nav .nav-links { justify-content: center; }
+  nav .nav-links a { padding: 0.7rem 0.35rem; font-size: 0.76rem; white-space: nowrap; }
+  footer { padding: 1.1rem 0.75rem; }
+  footer .footer-links { gap: 0.45rem 0.75rem; }
+  footer .footer-links a { font-size: 0.76rem; white-space: nowrap; }
   .gallery { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .gallery.two-up { grid-template-columns: 1fr; }
   .carousel-stage { height: 300px; }
